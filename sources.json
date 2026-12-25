@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:14:22.433Z",
+  "updatedAt": "2026-12-25T08:22:14.092Z",
   "vod": [
     {
       "id": "831fd9af890be5d389b213b0",
@@ -137,15 +137,6 @@
       "mode": "合集"
     },
     {
-      "id": "0e1080dc537e9ab0c5d7fb59",
-      "name": "哔哩 · 歌曲",
-      "api": "https://api.bilibili.com",
-      "header": {},
-      "search": true,
-      "kind": "bili",
-      "mode": "歌曲"
-    },
-    {
       "id": "1b6b7f1ff5d0ea26094b3219",
       "name": "哔哩 · 高中",
       "api": "https://api.bilibili.com",
@@ -164,13 +155,13 @@
       "mode": "初中"
     },
     {
-      "id": "02fadd3ef08ba77a12ee777f",
-      "name": "哔哩 · 戏曲",
+      "id": "f178a49eb4c5ca24848a18dc",
+      "name": "哔哩 · 少儿",
       "api": "https://api.bilibili.com",
       "header": {},
       "search": true,
       "kind": "bili",
-      "mode": "戏曲"
+      "mode": "少儿"
     },
     {
       "id": "a171f67f4d4b40f368546bbe",
@@ -182,13 +173,22 @@
       "mode": "小学"
     },
     {
-      "id": "f178a49eb4c5ca24848a18dc",
-      "name": "哔哩 · 少儿",
+      "id": "0e1080dc537e9ab0c5d7fb59",
+      "name": "哔哩 · 歌曲",
       "api": "https://api.bilibili.com",
       "header": {},
       "search": true,
       "kind": "bili",
-      "mode": "少儿"
+      "mode": "歌曲"
+    },
+    {
+      "id": "02fadd3ef08ba77a12ee777f",
+      "name": "哔哩 · 戏曲",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "戏曲"
     },
     {
       "id": "b13589f647ed6f691407cfa2",
@@ -372,15 +372,15 @@
       "header": {}
     },
     {
-      "id": "ff58c4ccb4e86d8ac92a6d64",
-      "name": "B站直播",
-      "api": "https://sub.ottiptv.cc/bililive.m3u",
-      "header": {}
-    },
-    {
       "id": "05477682a4454215dbd01125",
       "name": "游魂",
       "api": "https://www.iyouhun.com/tv/zb",
+      "header": {}
+    },
+    {
+      "id": "0a3651cabd4529ff0330b618",
+      "name": "B站直播",
+      "api": "https://sub.ottiptv.cc/bililive.m3u",
       "header": {}
     },
     {

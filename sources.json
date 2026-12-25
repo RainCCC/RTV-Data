@@ -1,0 +1,405 @@
+{
+  "updatedAt": "2026-12-25T08:14:22.433Z",
+  "vod": [
+    {
+      "id": "831fd9af890be5d389b213b0",
+      "name": "影视非凡直连",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "dbc3eee310de28dd7fe129bc",
+      "name": "虎牙采集",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "2206061a61093e62e41ebde1",
+      "name": "影视天涯",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "304b542162692f550859f4a6",
+      "name": "光速采集",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "b87a150862d9c82cc48cd290",
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "8cf90b7438000b66d7e80469",
+      "name": "艾旦采集",
+      "api": "https://www.lovedan.net/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "b4c01275942c5bb3ef0d8382",
+      "name": "旺旺",
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "b23cc04348366616cbe19fc0",
+      "name": "非凡采集",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "1b1d2aae39bb130e6b2795ef",
+      "name": "烂大街",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "764f3246f207ff872db6022f",
+      "name": "闪电资源切",
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "61a138cd664a48936716719c",
+      "name": "三六零",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "ae8bfc73c6dc7c57b5e22b8b",
+      "name": "丫丫采集",
+      "api": "https://yayazy2.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "330f92302d49771985f38419",
+      "name": "闪电采集",
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "667c14ca92c40a24ef7589b7",
+      "name": "最大采集",
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "37fb6e2e2e53a8c23b4de643",
+      "name": "无尽采集",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "bc4b154b9087ad107bcee73b",
+      "name": "光速采集",
+      "api": "http://api.guangsuapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "c0103c5dc2d20c5e5d88334c",
+      "name": "天涯采集",
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "180a64f56028e69d45434c12",
+      "name": "极速采集",
+      "api": "https://jszyapicj.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "bbea5276f198208d7fcb855a",
+      "name": "哔哩 · 合集",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "合集"
+    },
+    {
+      "id": "0e1080dc537e9ab0c5d7fb59",
+      "name": "哔哩 · 歌曲",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "歌曲"
+    },
+    {
+      "id": "1b6b7f1ff5d0ea26094b3219",
+      "name": "哔哩 · 高中",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "高中"
+    },
+    {
+      "id": "957e765bbf3cd68e8c0cf977",
+      "name": "哔哩 · 初中",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "初中"
+    },
+    {
+      "id": "02fadd3ef08ba77a12ee777f",
+      "name": "哔哩 · 戏曲",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "戏曲"
+    },
+    {
+      "id": "a171f67f4d4b40f368546bbe",
+      "name": "哔哩 · 小学",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "小学"
+    },
+    {
+      "id": "f178a49eb4c5ca24848a18dc",
+      "name": "哔哩 · 少儿",
+      "api": "https://api.bilibili.com",
+      "header": {},
+      "search": true,
+      "kind": "bili",
+      "mode": "少儿"
+    },
+    {
+      "id": "b13589f647ed6f691407cfa2",
+      "name": "央视",
+      "api": "https://api.cntv.cn",
+      "header": {},
+      "search": true,
+      "kind": "cctv"
+    },
+    {
+      "id": "0e9a2b6be3e3e2c400546f76",
+      "name": "影视iy",
+      "api": "https://www.iysdq2.com",
+      "header": {},
+      "search": true,
+      "kind": "iy"
+    },
+    {
+      "id": "d6754928641712b90baa567a",
+      "name": "豆瓣",
+      "api": "https://movie.douban.com/j/",
+      "header": {},
+      "search": true,
+      "kind": "douban",
+      "catalog": true
+    },
+    {
+      "id": "be245d326c490495fb81753d",
+      "name": "爱影视 1",
+      "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "a6a77d387b8fc6a0df126d56",
+      "name": "爱影视 2",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php/provide/vod/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "30316d45ca5a20c7ed22fe7a",
+      "name": "芒果TV",
+      "api": "https://pianku.api.mgtv.com/rider/list/pcweb/v3",
+      "header": {},
+      "search": false,
+      "kind": "mgtv",
+      "catalog": true
+    },
+    {
+      "id": "e41e35eb500f6f7ee0cd2082",
+      "name": "爱奇艺",
+      "api": "https://pcw-api.iqiyi.com/search/recommend/list",
+      "header": {},
+      "search": true,
+      "kind": "iqiyi",
+      "catalog": true
+    },
+    {
+      "id": "7f6ce973caa7dadb37249d57",
+      "name": "爱影视 1",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8/",
+      "header": {},
+      "search": true
+    },
+    {
+      "id": "43288ca2febf2b92fef543d2",
+      "name": "分享爱影 4",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "header": {},
+      "search": true
+    }
+  ],
+  "live": [
+    {
+      "id": "45baa44c2e2fbe5f9aae8046",
+      "name": "IPTV默认源",
+      "api": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "header": {}
+    },
+    {
+      "id": "b49b0ac27bf7e578e8388c54",
+      "name": "应该能看",
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
+      "header": {}
+    },
+    {
+      "id": "a8ca336f64e0b281fd0cebd0",
+      "name": "直播电视IPv4",
+      "api": "https://live.zbds.top/tv/iptv4.m3u",
+      "header": {}
+    },
+    {
+      "id": "adba97bc4577b21a867a237f",
+      "name": "范明明直播源",
+      "api": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "header": {}
+    },
+    {
+      "id": "78af681b67a2632082738528",
+      "name": "Gather果",
+      "api": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "header": {}
+    },
+    {
+      "id": "e7102220d07e3a25975cfcdd",
+      "name": "综合直播",
+      "api": "http://193.123.86.190:14888/TV/iptv.php",
+      "header": {}
+    },
+    {
+      "id": "ad744d3b5be917f300000954",
+      "name": "cluntoptest",
+      "api": "https://clun.top/lib/iptv_test.m3u",
+      "header": {}
+    },
+    {
+      "id": "b4476f1b75d7eaf8ad21b8fe",
+      "name": "Kimentanm",
+      "api": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "header": {}
+    },
+    {
+      "id": "a1399a83a2d568baf7f94f0a",
+      "name": "直播电视IPv4TXT",
+      "api": "https://live.zbds.top/tv/iptv4.txt",
+      "header": {}
+    },
+    {
+      "id": "a5689796fcab2db5a7ccf20b",
+      "name": "myIPTVIPv4",
+      "api": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "header": {}
+    },
+    {
+      "id": "c939dff79899943bed1cdb1d",
+      "name": "Supprise",
+      "api": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "header": {}
+    },
+    {
+      "id": "2d8cfbedd67cfd7b66412737",
+      "name": "cluntop",
+      "api": "https://clun.top/lib/iptv.m3u",
+      "header": {}
+    },
+    {
+      "id": "cb2516c70fe77881104aa2a7",
+      "name": "IPTVorg台湾",
+      "api": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "header": {}
+    },
+    {
+      "id": "22e39090537087bc50efddbc",
+      "name": "斗鱼一起看",
+      "api": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "header": {}
+    },
+    {
+      "id": "3828f916a6b081c2ef1d05bd",
+      "name": "虎牙一起看",
+      "api": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "header": {}
+    },
+    {
+      "id": "9b16e83ea8885490f3bf6b4e",
+      "name": "手动不知何时更新",
+      "api": "https://szyyds.cn/tv/live/x.txt",
+      "header": {}
+    },
+    {
+      "id": "40ef6b237ad8b709e2c60583",
+      "name": "歌手直播",
+      "api": "https://mgtv.ottiptv.cc/mglist.m3u",
+      "header": {}
+    },
+    {
+      "id": "80d1c437be19b607ebfdb9c1",
+      "name": "YY轮播",
+      "api": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "header": {}
+    },
+    {
+      "id": "ff58c4ccb4e86d8ac92a6d64",
+      "name": "B站直播",
+      "api": "https://sub.ottiptv.cc/bililive.m3u",
+      "header": {}
+    },
+    {
+      "id": "05477682a4454215dbd01125",
+      "name": "游魂",
+      "api": "https://www.iyouhun.com/tv/zb",
+      "header": {}
+    },
+    {
+      "id": "4938240fe99fdde1f7f78b91",
+      "name": "海外TV直播翻",
+      "api": "https://iptv-org.github.io/iptv/index.m3u",
+      "header": {}
+    },
+    {
+      "id": "0c3ab87652c35e612ee006ec",
+      "name": "世界各地免费电视频道",
+      "api": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "header": {}
+    },
+    {
+      "id": "93d9dd31e492027e3add8174",
+      "name": "经典电视剧",
+      "api": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
+      "header": {}
+    }
+  ]
+}

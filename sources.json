@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:06:02.627Z",
+  "updatedAt": "2026-12-25T09:17:14.187Z",
   "vod": [
     {
       "id": "831fd9af890be5d389b213b0",
@@ -264,9 +264,9 @@
   ],
   "live": [
     {
-      "id": "45baa44c2e2fbe5f9aae8046",
-      "name": "IPTV默认源",
-      "api": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "id": "dbe77fe9648cc5e2d2a5fb1e",
+      "name": "GuovinIPv4",
+      "api": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
       "header": {}
     },
     {
@@ -375,6 +375,12 @@
       "id": "05477682a4454215dbd01125",
       "name": "游魂",
       "api": "https://www.iyouhun.com/tv/zb",
+      "header": {}
+    },
+    {
+      "id": "45baa44c2e2fbe5f9aae8046",
+      "name": "IPTV默认源",
+      "api": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
       "header": {}
     },
     {

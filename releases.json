@@ -1,8 +1,8 @@
 {
   "latestVersion": "1.2.0",
   "latestBuild": 3,
-  "publishedAt": "2026-12-25T09:06:26.056Z",
-  "notes": "1. 品牌升级为 RTV，固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持云端联网热更新数据源（RTV-Data）与自定义订阅地址\n4. 支持 App 检查更新，Android 端支持 App 内直链下载与系统安装器一键升级",
+  "publishedAt": "2026-12-25T09:07:10.263Z",
+  "notes": "RTV v1.2.0 安装包更新",
   "sourcesUrl": "https://raw.githubusercontent.com/RainCCC/RTV-Data/main/sources.json",
   "releasePage": "https://github.com/RainCCC/RTV-Data/releases",
   "android": {
@@ -21,8 +21,8 @@
     {
       "version": "1.2.0",
       "build": 3,
-      "publishedAt": "2026-12-25T09:06:26.056Z",
-      "notes": "1. 品牌升级为 RTV，固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持云端联网热更新数据源（RTV-Data）与自定义订阅地址\n4. 支持 App 检查更新，Android 端支持 App 内直链下载与系统安装器一键升级",
+      "publishedAt": "2026-12-25T09:07:10.263Z",
+      "notes": "RTV v1.2.0 安装包更新",
       "androidUrl": "https://github.com/RainCCC/RTV-Data/releases/download/v1.2.0/RTV-1.2.0-Android.apk",
       "iosUrl": "https://github.com/RainCCC/RTV-Data/releases/download/v1.2.0/RainTV-1.2.0-iOS-iPadOS-unsigned.ipa"
     }

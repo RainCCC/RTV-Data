@@ -1,8 +1,8 @@
 {
   "latestVersion": "1.2.0",
   "latestBuild": 3,
-  "publishedAt": "2026-12-25T08:22:40.918Z",
-  "notes": "1. 固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持联网热更新数据源、自定义订阅地址与 App 版本检查更新",
+  "publishedAt": "2026-12-25T08:38:59.463Z",
+  "notes": "1. 固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持云端联网热更新数据源与自定义订阅地址\n4. 支持 App 检查更新，Android 端支持 App 内直链下载与系统安装器一键升级",
   "sourcesUrl": "https://raw.githubusercontent.com/RainCCC/RainTV-Data/main/sources.json",
   "releasePage": "https://github.com/RainCCC/RainTV-Data/releases",
   "android": {
@@ -21,8 +21,8 @@
     {
       "version": "1.2.0",
       "build": 3,
-      "publishedAt": "2026-12-25T08:22:40.918Z",
-      "notes": "1. 固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持联网热更新数据源、自定义订阅地址与 App 版本检查更新",
+      "publishedAt": "2026-12-25T08:38:59.463Z",
+      "notes": "1. 固定统一影视分类（国产影片/国产剧/综艺/国外影片/国外剧等）\n2. 搜索页横竖屏重构与首字母实时全网联想\n3. 支持云端联网热更新数据源与自定义订阅地址\n4. 支持 App 检查更新，Android 端支持 App 内直链下载与系统安装器一键升级",
       "androidUrl": "https://github.com/RainCCC/RainTV-Data/releases/download/v1.2.0/RainTV-1.2.0-Android.apk",
       "iosUrl": "https://github.com/RainCCC/RainTV-Data/releases/download/v1.2.0/RainTV-1.2.0-iOS-iPadOS-unsigned.ipa"
     }

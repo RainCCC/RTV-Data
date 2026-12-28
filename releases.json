@@ -1,18 +1,26 @@
 {
-  "latestVersion": "1.0.1",
-  "latestBuild": 2,
-  "publishedAt": "2026-12-28T09:17:09.914Z",
-  "notes": "RTV v1.0.1 更新内容：\n1. 优化电视端影视与直播播放遥控器操控，彻底消除方向键、确认键、返回键与抽屉/隐藏控件的操作冲突\n2. 重构直播播放页 UI：移除暂停按钮并改为刷新重连，换台采用轻量底部 OSD 信息条，支持收藏频道\n3. 直播页点击中间按钮（或遥控器确认键/左键）可在左侧滑出双栏频道列表，支持分组与快速换台\n4. 默认直播数据源切换为实测最稳定的 cluntop（央视/卫视核心台 100% 可播，多线路兜底）",
+  "latestVersion": "1.0.2",
+  "latestBuild": 3,
+  "publishedAt": "2026-12-28T09:50:56.923Z",
+  "notes": "RTV v1.0.2 更新内容：\n1. 直播页面与左侧选台列表优先展示央视（CCTV）、其次卫视与 4K/8K 频道\n2. 修复 Android TV 打开选台列表时按返回键误退整个直播页的问题，返回键仅先关闭选台列表\n3. 直播播放页新增防误退保护：全屏播放时需 2 秒内连按两次返回键才会退出直播\n4. 修复升级到最新版后检查更新仍误报有新版本的问题（同步构建号校验）",
   "sourcesUrl": "https://raw.githubusercontent.com/RainCCC/RTV-Data/main/sources.json",
   "releasePage": "https://github.com/RainCCC/RTV-Data/releases",
   "android": {
-    "version": "1.0.1",
-    "build": 2,
-    "filename": "RTV-1.0.1-Android.apk",
-    "url": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.1/RTV-1.0.1-Android.apk"
+    "version": "1.0.2",
+    "build": 3,
+    "filename": "RTV-1.0.2-Android.apk",
+    "url": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.2/RTV-1.0.2-Android.apk"
   },
   "ios": null,
   "releases": [
+    {
+      "version": "1.0.2",
+      "build": 3,
+      "publishedAt": "2026-12-28T09:50:56.923Z",
+      "notes": "RTV v1.0.2 更新内容：\n1. 直播页面与左侧选台列表优先展示央视（CCTV）、其次卫视与 4K/8K 频道\n2. 修复 Android TV 打开选台列表时按返回键误退整个直播页的问题，返回键仅先关闭选台列表\n3. 直播播放页新增防误退保护：全屏播放时需 2 秒内连按两次返回键才会退出直播\n4. 修复升级到最新版后检查更新仍误报有新版本的问题（同步构建号校验）",
+      "androidUrl": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.2/RTV-1.0.2-Android.apk",
+      "iosUrl": ""
+    },
     {
       "version": "1.0.1",
       "build": 2,

@@ -1,5 +1,4 @@
 {
-  "updatedAt": "2026-12-25T09:17:14.187Z",
   "vod": [
     {
       "id": "831fd9af890be5d389b213b0",
@@ -264,6 +263,12 @@
   ],
   "live": [
     {
+      "id": "2d8cfbedd67cfd7b66412737",
+      "name": "cluntop",
+      "api": "https://clun.top/lib/iptv.m3u",
+      "header": {}
+    },
+    {
       "id": "dbe77fe9648cc5e2d2a5fb1e",
       "name": "GuovinIPv4",
       "api": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
@@ -327,12 +332,6 @@
       "id": "9fe893d81b56a6b11d61c8b0",
       "name": "Supprise",
       "api": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-      "header": {}
-    },
-    {
-      "id": "2d8cfbedd67cfd7b66412737",
-      "name": "cluntop",
-      "api": "https://clun.top/lib/iptv.m3u",
       "header": {}
     },
     {

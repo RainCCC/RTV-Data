@@ -1,18 +1,26 @@
 {
-  "latestVersion": "1.0.0",
-  "latestBuild": 1,
-  "publishedAt": "2026-12-25T09:40:26.187Z",
-  "notes": "RTV v1.0.0 正式发布：\n1. 固定统一影视分类（全部 / 国产影片 / 国产剧 / 综艺 / 国外影片 / 国外剧 / 动漫 / 短剧 / 纪录片）\n2. 独立搜索页（默认搜本站 + 一键全站搜，横屏 6×6 首字母键盘与全网实时联想）\n3. 独立全屏设置页，支持云端热更新数据源、自定义订阅地址与 App 内下载升级\n4. 升级主流播放器操控体验（锁屏、选集/频道/线路/倍速侧边抽屉、画面比例、双击快进退）",
+  "latestVersion": "1.0.1",
+  "latestBuild": 2,
+  "publishedAt": "2026-12-28T09:17:09.914Z",
+  "notes": "RTV v1.0.1 更新内容：\n1. 优化电视端影视与直播播放遥控器操控，彻底消除方向键、确认键、返回键与抽屉/隐藏控件的操作冲突\n2. 重构直播播放页 UI：移除暂停按钮并改为刷新重连，换台采用轻量底部 OSD 信息条，支持收藏频道\n3. 直播页点击中间按钮（或遥控器确认键/左键）可在左侧滑出双栏频道列表，支持分组与快速换台\n4. 默认直播数据源切换为实测最稳定的 cluntop（央视/卫视核心台 100% 可播，多线路兜底）",
   "sourcesUrl": "https://raw.githubusercontent.com/RainCCC/RTV-Data/main/sources.json",
   "releasePage": "https://github.com/RainCCC/RTV-Data/releases",
   "android": {
-    "version": "1.0.0",
-    "build": 1,
-    "filename": "RTV-1.0.0-Android.apk",
-    "url": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.0/RTV-1.0.0-Android.apk"
+    "version": "1.0.1",
+    "build": 2,
+    "filename": "RTV-1.0.1-Android.apk",
+    "url": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.1/RTV-1.0.1-Android.apk"
   },
   "ios": null,
   "releases": [
+    {
+      "version": "1.0.1",
+      "build": 2,
+      "publishedAt": "2026-12-28T09:17:09.914Z",
+      "notes": "RTV v1.0.1 更新内容：\n1. 优化电视端影视与直播播放遥控器操控，彻底消除方向键、确认键、返回键与抽屉/隐藏控件的操作冲突\n2. 重构直播播放页 UI：移除暂停按钮并改为刷新重连，换台采用轻量底部 OSD 信息条，支持收藏频道\n3. 直播页点击中间按钮（或遥控器确认键/左键）可在左侧滑出双栏频道列表，支持分组与快速换台\n4. 默认直播数据源切换为实测最稳定的 cluntop（央视/卫视核心台 100% 可播，多线路兜底）",
+      "androidUrl": "https://github.com/RainCCC/RTV-Data/releases/download/v1.0.1/RTV-1.0.1-Android.apk",
+      "iosUrl": ""
+    },
     {
       "version": "1.0.0",
       "build": 1,
